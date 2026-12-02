@@ -19,8 +19,8 @@ export function SiteFooter(): JSX.Element {
     <footer className="border-line bg-surface relative mt-4 border-t">
       <div className="neon-hairline absolute inset-x-0 -top-px" aria-hidden="true" />
 
-      <div className="shell flex flex-col items-center gap-3 py-8 text-center">
-        <VynWordmark className="h-10 w-auto" title="VYN wordmark" />
+      <div className="shell flex flex-col items-center gap-3.5 py-10 text-center">
+        <VynWordmark className="h-11 w-auto" title="VYN wordmark" />
         <p className="text-muted text-sm">
           {site.name}
           <span className="font-display text-faint mt-2 block text-[11px] tracking-[0.34em] uppercase">
@@ -96,7 +96,7 @@ export function SiteFooter(): JSX.Element {
         </a>
       </div>
 
-      <div className="shell border-line text-faint flex flex-col gap-2 border-t py-3 text-[11px] tracking-[0.1em] uppercase sm:flex-row sm:items-center sm:justify-between">
+      <div className="shell border-line text-faint flex flex-col gap-2 border-t py-4 text-[11px] tracking-[0.1em] uppercase sm:flex-row sm:items-center sm:justify-between">
         <p>
           © {year} {site.shortName}. All rights reserved.
         </p>

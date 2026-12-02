@@ -16,7 +16,7 @@ const LOGOS: Array<{ src: string; alt: string; width: number; height: number }> 
 
 export function FundingStrip(): JSX.Element {
   return (
-    <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 bg-white px-6 pt-3 pb-2.5">
+    <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 bg-white px-6 pt-3.5 pb-3">
       {LOGOS.map(function (logo, i): JSX.Element {
         return (
           <div key={logo.src} className="flex items-center gap-6">
@@ -28,7 +28,7 @@ export function FundingStrip(): JSX.Element {
               height={logo.height}
               loading="lazy"
               decoding="async"
-              className="h-8 w-auto"
+              className="h-9 w-auto"
             />
           </div>
         );
