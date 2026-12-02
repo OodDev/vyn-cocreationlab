@@ -19,8 +19,8 @@ export function SiteFooter(): JSX.Element {
     <footer className="border-line bg-surface relative mt-4 border-t">
       <div className="neon-hairline absolute inset-x-0 -top-px" aria-hidden="true" />
 
-      <div className="shell flex flex-col items-center gap-6 py-20 text-center">
-        <VynWordmark className="h-16 w-auto" title="VYN wordmark" />
+      <div className="shell flex flex-col items-center gap-3 py-8 text-center">
+        <VynWordmark className="h-10 w-auto" title="VYN wordmark" />
         <p className="text-muted text-sm">
           {site.name}
           <span className="font-display text-faint mt-2 block text-[11px] tracking-[0.34em] uppercase">
@@ -29,7 +29,7 @@ export function SiteFooter(): JSX.Element {
         </p>
 
         <nav aria-label="Footer">
-          <ul className="text-muted flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm">
+          <ul className="text-muted flex flex-wrap items-center justify-center gap-x-6 gap-y-1.5 text-sm">
             <li>
               <Link href="/" className="hover:text-accent transition-colors">
                 Home
@@ -89,14 +89,14 @@ export function SiteFooter(): JSX.Element {
 
         <a
           href={mailtoHref()}
-          className="font-display text-ink hover:text-accent mt-2 inline-block text-lg leading-snug transition-colors"
+          className="font-display text-ink hover:text-accent mt-1 inline-block text-lg leading-snug transition-colors"
         >
           Have a project in mind?
           <span className="text-accent block text-sm">Write to the lab →</span>
         </a>
       </div>
 
-      <div className="shell border-line text-faint flex flex-col gap-2 border-t py-5 text-[11px] tracking-[0.1em] uppercase sm:flex-row sm:items-center sm:justify-between">
+      <div className="shell border-line text-faint flex flex-col gap-2 border-t py-3 text-[11px] tracking-[0.1em] uppercase sm:flex-row sm:items-center sm:justify-between">
         <p>
           © {year} {site.shortName}. All rights reserved.
         </p>
